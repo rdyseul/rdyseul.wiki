@@ -15,4 +15,5 @@ What’s in store?
 •	Learn about the history and sheer power of harnessing steam.
 
 **[CLICK HERE](http://usboiler.net/library/USBoilerReport/usbrjuly2015/index.html)** to read our interactive July 2015 issue of the USBR.
+
 **[CLICK HERE](https://file.ac/XFT606-DjXI/USBR%20July%202015.pdf)** for a low res PDF version.
